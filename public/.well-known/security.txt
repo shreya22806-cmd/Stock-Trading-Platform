@@ -1,0 +1,7 @@
+Contact: https://github.com/shreya22806-cmd/Stock-Trading-Platform/issues
+Expires: 2026-12-31T23:59:59.000Z
+Preferred-Languages: en
+
+# Security Policy
+# For security vulnerabilities, please email the contact above.
+# This is an educational project. Responsible disclosure appreciated.

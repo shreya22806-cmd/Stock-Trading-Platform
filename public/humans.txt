@@ -1,0 +1,16 @@
+/* TEAM */
+Developer: Shreya Agrawal
+Repository: https://github.com/shreya22806-cmd/Stock-Trading-Platform
+
+/* THANKS */
+DORA - Full-stack ML platform for stock predictions
+Built with Next.js, React, TypeScript, Python, FastAPI, LightGBM, MongoDB
+
+/* SITE */
+Last update: 2026/12/01
+Standards: HTML5, CSS3, JavaScript ES6+
+Components: React, Next.js, Tailwind CSS, Framer Motion
+Backend: Node.js, Express, Python, FastAPI
+ML: LightGBM, SHAP, Google Gemini
+Database: MongoDB, Redis
+Deployment: Vercel, Render

@@ -1,0 +1,96 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+
+# Next.js
+.next/
+out/
+build/
+
+# Python
+.venv*/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+dist/
+ml_backend/.venv/
+ml_backend/venv/
+ml_backend/__pycache__/
+ml_backend/**/__pycache__/
+**/__pycache__/
+
+# Environment files
+.env
+.env.*
+.env.local
+.env.development
+.env.production
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Lock files (optional - remove if you want to track them)
+package-lock.json
+pnpm-lock.yaml
+backend/package-lock.json
+backend/pnpm-lock.yaml
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel
+
+# Sessions & temp
+sessions/
+
+# Models (large binary files - too big for GitHub, use Git LFS or download separately)
+models/
+# But DO track Python source files in ml_backend/models/
+!ml_backend/models/
+!ml_backend/models/*.py
+!ml_backend/models/__init__.py
+# And DO track backend Mongoose schema files
+!backend/src/models/
+!backend/src/models/*.js
+
+# ML pipeline logs & temp data
+pipeline_log*.txt
+sentiment_cron_log.txt
+build_output.txt
+ml_backend/data_cache/
+ml_backend/scripts/smoke_data/
+
+# GitHub Actions log artifacts (downloaded for debugging)
+logs_*/
+*.zip
+
+# Debug / diagnostic scripts (dev-only, not production)
+_check_db*.py
+_diagnose*.py
+
+# Batch attempt logs from CI
+batch_*_attempt_*.log
+eval_report.txt
+drift_report.txt
+retention_report.txt
+
+# MongoDB exports
+stock_predictor.*.json
